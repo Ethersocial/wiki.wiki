@@ -1,2 +1,2 @@
 # Basic
-* [EtherSocial White Paper](https://github.com/ethersocial/wiki/wiki/EtherSocial-White-Paper-Korean)
+* [EtherSocial White Paper](https://github.com/ethersocial/wiki/wiki/White-Paper-Korean)
