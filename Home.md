@@ -1,4 +1,4 @@
-# Welcome to EtherSocial Wiki
+# Welcome to the EtherSocial Wiki
 
 This is the community-maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform built by the Ethereum Foundation, including Ethereum, the generalized blockchain for smart contract development, as well as sister protocols like Whisper, the private low-level datagram communication platform, and Swarm.
 
