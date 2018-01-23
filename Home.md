@@ -6,7 +6,7 @@ Users signed in with GitHub can edit and add pages using the browser or locally.
 
 
 ## Status
-Releases / development timeline/roadmap
+### Releases / development timeline/roadmap
 See here.
 
 
