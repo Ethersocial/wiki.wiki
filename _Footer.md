@@ -1,1 +1,1 @@
-[[한국어](https://github.com/ethersocial/wiki/wiki/EtherSocial-White-Paper-Korean) | [English](https://github.com/ethersocial/wiki/wiki/EtherSocial-White-Paper-English)]
+[[한국어](https://github.com/ethersocial/wiki/wiki/White-Paper-Korean) | [English](https://github.com/ethersocial/wiki/wiki/White-Paper-English)]
