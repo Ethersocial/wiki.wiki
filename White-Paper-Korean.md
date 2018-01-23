@@ -22,3 +22,23 @@
 ### 상태변환시스템으로서의 비트코인(Bitcoin As A State Transition System)
 
 ![상태변환시스템으로서의 비트코인(Bitcoin As A State Transition System)](https://raw.githubusercontent.com/ethereumbuilders/GitBook/master/en/vitalik-diagrams/statetransition.png)
+
+기술적인 관점에서 보았을 때, 비트코인과 같은 암호화 화폐의 장부는 하나의 상태변환시스템(state transition system)으로 생각해볼 수 있다. 이 시스템은, 현재 모든 비트코인의 소유권 현황으로 이루어진 하나의 “상태(state)” 와 이 현재 상태와 트랜잭션을 받아서 그 결과로써 새로운 상태를 출력해주는 “상태변환함수(state transition function)”로 구성되어 있다. 표준 은행 시스템에 비유하자면 상태는 모든 계좌잔고표(balance sheet)이고 트랜잭션은 A에서 B로 $X를 송금하라는 요청이며, 상태변환함수에 의해 A의 계좌에서는 $X가 감소하고 B의 계좌에서는 $X가 증가한다. 만약 처음에 A의 계좌에 있는 금액이 $X 이하인 경우에는 상태변환함수가 에러를 리턴한다. 이러한 상태변환를 비트코인 장부에서는 다음과 같이 정의할 수 있다.
+
+    APPLY(S,TX) -> S' or ERROR
+
+은행 시스템 예시에서는 다음과 같다.
+
+    APPLY({ Alice: $50, Bob: $50 },"send $20 from Alice to Bob") = { Alice: $30, Bob: $70 }
+
+    APPLY({ Alice: $50, Bob: $50 },"send $70 from Alice to Bob") = ERROR
+
+비트코인에서 "상태(state)"는 생성되었지만 아직 사용되지 않은 모든 코인들의 집합(기술적표현으로는 '소비되지 않은 트랜잭션 출력', UTXO(Unspent Transaction Outputs))이다. 각 UTXO들에는 각자의 코인금액이 표시되어 있고 이 UTXO의 소유자(20byte의 주소로 정의되는 암호화된 공개키(public key)[1]) 정보가 들어 있다. 트랜잭션은 하나 이상의 입력(inputs) 및 출력을 포함한다. 각 입력에는 보내는 쪽 지갑주소에서 선택된 기존 UTXO에 대한 참조정보와, 해당지갑주소에 대응되는 개인키(private key)가 생성한 암호화된 서명을 담고 있다. 그리고 각 출력들은 상태에 추가될 새로운 UTXO정보를 가지고 있다.
+
+상태변환함수 `APPLY(S,TX) -> S'`는 다음과 같이 정의할 수 있다.
+
+1. TX의 각 입력에 대해 :
+** 만약 참조된 UTXO가 S에 없다면, 에러를 리턴.
+** 만약 서명이 UTXO의 소유자와 매치되지 않으면, 에러를 리턴.
+2. 만약 입력에 사용된 UTXO들 금액의 합이 출력 UTXO들 금액의 합보다 작으면, 에러를 리턴.
+3. 입력에 사용된 UTXO가 삭제되고 출력 UTXO가 추가된 S를 리턴.
