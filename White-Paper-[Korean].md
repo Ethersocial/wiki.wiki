@@ -166,8 +166,6 @@ ESC는 이더소셜의 스마트 컨트랙트를 구동하기 위한 수수료�
 
 
 ### 블록체인과 채굴(Blockchain and Mining)
-![](https://raw.githubusercontent.com/ethereumbuilders/GitBook/master/en/vitalik-diagrams/apply_block_diagram.png)
-
 이더소셜 블록체인은 앞에서 설명한 비트코인 블록체인과 유사하지만 여러 차이점이 있다. 가장 큰 차이점으로는 비트코인과는 달리 이더소셜 블록은 가장 최근의 계정 상태, 블록 넘버, difficulty를 포함한다는 것이다. 비트코인은 블록에 블록넘버가 없어서 블록번호를 알려면 처음블록부터 카운트를 해야 한다.
 
 기본적인 이더소셜의 블록검증 방법은 다음과 같다.
