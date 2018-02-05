@@ -98,7 +98,7 @@
 
 ### 채굴
 
-![](https://raw.githubusercontent.com/ethereumbuilders/GitBook/master/en/vitalik-diagrams/block.png)
+![](https://ethersocial.org/images/blockchain_process.png)
 
 블록체인 구조는 매우 단순하다. ‘최초의 블록이 정상인가’, ‘이후 생성되는 하나하나의 블록이 정상인가’의 개념으로 존재한다. 우리는 매번 생성되는 블록체인이 정상적으로 생성되는지 감시하면 되고, 이를 끝없이 붙여 나가면, 하나의 블록체인에 이제까지의 모든 소유와 거래를 담을 수 있다.
 
