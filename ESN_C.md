@@ -12,7 +12,7 @@
 ### 目录
 
 ## 基于智能合约的去中心化论坛应用程序平台
-【历史（History）】(#%E5%8E%86%E5%8F%B2history)
+【历史（History](#%E5%8E%86%E5%8F%B2history)
   * 【比特币简介】(#%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%9D%98-%EC%86%8C%EA%B0%9C)
   * 【比特币的极限】(#%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%9D%98-%ED%95%9C%EA%B3%84)
   * 【以太坊简介】(#%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%EC%9D%98-%EC%86%8C%EA%B0%9C)
