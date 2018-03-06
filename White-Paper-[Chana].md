@@ -18,35 +18,35 @@
   * [以太坊简介]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%AE%80%E4%BB%8B)
   * [以太坊的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%9A%84%E6%9E%81%E9%99%90)
   * [虚拟货币简介]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%99%9A%E6%8B%9F%E8%B4%A7%E5%B8%81%E7%AE%80%E4%BB%8B)
-  *[Steemit的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#steemit%E7%9A%84%E6%9E%81%E9%99%90)
+  * [Steemit的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#steemit%E7%9A%84%E6%9E%81%E9%99%90)
  [比特币与基本概念]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%AF%94%E7%89%B9%E5%B8%81%E4%B8%8E%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
-*[基本概念整理]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E7%9A%84%E6%95%B4%E7%90%86)
-*[挖矿]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%8C%96%E7%9F%BF)
+* [基本概念整理]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E7%9A%84%E6%95%B4%E7%90%86)
+* [挖矿]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%8C%96%E7%9F%BF)
 [以太坊社交网]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91)
-*[以太坊社交网的账户]（https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%9A%84%E8%B4%A6%E6%88%B7)
-*[消息与交易]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AF%E4%B8%8E%E4%BA%A4%E6%98%93)
-*[消息（Messages）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AFmessages)
-*[区块链与挖矿（Blockchain and Mining）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E6%8C%96%E7%9F%BFblockchain-and-mining)
+* [以太坊社交网的账户]（https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%9A%84%E8%B4%A6%E6%88%B7)
+* [消息与交易]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AF%E4%B8%8E%E4%BA%A4%E6%98%93)
+* [消息（Messages）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AFmessages)
+* [区块链与挖矿（Blockchain and Mining）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E6%8C%96%E7%9F%BFblockchain-and-mining)
 [应用程序（Applications）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8Fapplications)
-*[代币系统（Token Systems）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9Ftoken-systems)
+* [代币系统（Token Systems）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9Ftoken-systems)
 [补偿型社交的适用过程]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E5%9E%8B%E7%A4%BE%E4%BA%A4%E7%9A%84%E9%80%82%E7%94%A8%E8%BF%87%E7%A8%8B)
-*[货币事业化过程中所需部分]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%B4%A7%E5%B8%81%E4%BA%8B%E4%B8%9A%E5%8C%96%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%89%80%E9%9C%80%E9%83%A8%E5%88%86)
-*[为激活论坛的货币特征]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E6%BF%80%E6%B4%BB%E8%AE%BA%E5%9D%9B%E7%9A%84%E8%B4%A7%E5%B8%81%E7%89%B9%E5%BE%81)
-*[为使用货币的论坛必要条件]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E4%BD%BF%E7%94%A8%E8%B4%A7%E5%B8%81%E7%9A%84%E8%AE%BA%E5%9D%9B%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6)
-*[拓展到游戏以外各种论坛的功能]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%89%A9%E5%B1%95%E5%88%B0%E6%B8%B8%E6%88%8F%E4%BB%A5%E5%A4%96%E5%90%84%E7%A7%8D%E8%AE%BA%E5%9D%9B%E7%9A%84%E7%9A%84%E5%8A%9F%E8%83%BD)
-*[为实际适用所需的API]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E5%AE%9E%E9%99%85%E9%80%82%E7%94%A8%E6%89%80%E9%9C%80%E7%9A%84api)
+* [货币事业化过程中所需部分]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%B4%A7%E5%B8%81%E4%BA%8B%E4%B8%9A%E5%8C%96%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%89%80%E9%9C%80%E9%83%A8%E5%88%86)
+* [为激活论坛的货币特征]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E6%BF%80%E6%B4%BB%E8%AE%BA%E5%9D%9B%E7%9A%84%E8%B4%A7%E5%B8%81%E7%89%B9%E5%BE%81)
+* [为使用货币的论坛必要条件]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E4%BD%BF%E7%94%A8%E8%B4%A7%E5%B8%81%E7%9A%84%E8%AE%BA%E5%9D%9B%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6)
+* [拓展到游戏以外各种论坛的功能]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%89%A9%E5%B1%95%E5%88%B0%E6%B8%B8%E6%88%8F%E4%BB%A5%E5%A4%96%E5%90%84%E7%A7%8D%E8%AE%BA%E5%9D%9B%E7%9A%84%E7%9A%84%E5%8A%9F%E8%83%BD)
+* [为实际适用所需的API]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E5%AE%9E%E9%99%85%E9%80%82%E7%94%A8%E6%89%80%E9%9C%80%E7%9A%84api)
 [补偿型内容论坛的开发计划]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E5%9E%8B%E5%86%85%E5%AE%B9%E8%AE%BA%E5%9D%9B%E7%9A%84%E5%BC%80%E5%8F%91%E8%AE%A1%E5%88%92)
-*[现论坛的一般形式]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E7%8E%B0%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%B8%80%E8%88%AC%E5%BD%A2%E5%BC%8F)
-*[开发方向]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BC%80%E5%8F%91%E6%96%B9%E5%90%91)
-*[积极的收益分配]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E7%A7%AF%E6%9E%81%E7%9A%84%E6%94%B6%E7%9B%8A%E5%88%86%E9%85%8D)
+* [现论坛的一般形式]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E7%8E%B0%E8%AE%BA%E5%9D%9B%E7%9A%84%E4%B8%80%E8%88%AC%E5%BD%A2%E5%BC%8F)
+* [开发方向]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BC%80%E5%8F%91%E6%96%B9%E5%90%91)
+* [积极的收益分配]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E7%A7%AF%E6%9E%81%E7%9A%84%E6%94%B6%E7%9B%8A%E5%88%86%E9%85%8D)
 [为以太坊社交网开发者的补偿项目]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91%E5%BC%80%E5%8F%91%E8%80%85%E7%9A%84%E8%A1%A5%E5%81%BF%E9%A1%B9%E7%9B%AE)
-*[补偿项目的范畴]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E9%A1%B9%E7%9B%AE%E7%9A%84%E8%8C%83%E7%95%B4)
-*[补偿项目运营]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E9%A1%B9%E7%9B%AE%E8%BF%90%E8%90%A5)
+* [补偿项目的范畴]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E9%A1%B9%E7%9B%AE%E7%9A%84%E8%8C%83%E7%95%B4)
+* [补偿项目运营]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E9%A1%B9%E7%9B%AE%E8%BF%90%E8%90%A5)
 [路线]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%B7%AF%E7%BA%BF)
 [其他焦点]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%85%B6%E4%BB%96%E7%84%A6%E7%82%B9)
-*[引入叔叔区块]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BC%95%E5%85%A5%E5%8F%94%E5%8F%94%E5%8C%BA%E5%9D%97)
-*[手续费]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%89%8B%E7%BB%AD%E8%B4%B9)
-*[通货与发行（Currency and Issuance]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E9%80%9A%E8%B4%A7%E5%8F%8A%E5%8F%91%E8%A1%8Ccurrency-and-issuance)
+* [引入叔叔区块]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BC%95%E5%85%A5%E5%8F%94%E5%8F%94%E5%8C%BA%E5%9D%97)
+* [手续费]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%89%8B%E7%BB%AD%E8%B4%B9)
+* [通货与发行（Currency and Issuance]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E9%80%9A%E8%B4%A7%E5%8F%8A%E5%8F%91%E8%A1%8Ccurrency-and-issuance)
 * [挖矿中心集中化（Mining Centralization）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%8C%96%E7%9F%BF%E4%B8%AD%E5%A4%AE%E9%9B%86%E4%B8%AD%E5%8C%96mining-centralization)
 [结论]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E7%BB%93%E8%AE%BA)
 
@@ -226,11 +226,11 @@ self.storage[to] = self.storage[to] + value
 ### 扩展到游戏以外各种论坛的的功能
 
 以太坊社交网的设计首先是符合内容奖励型的论坛，为了适用于今后游戏论坛和社交网络服务将继续扩大其模具。
-1.可通过以太坊社交网或基于以太坊社交网的代币来直接购买外部广告。
-2.可将这种广告的奖励提供给内容生产者。
-3.提供限制人均推荐或捐赠次数的功能，实现民主的投票。
-4.像博客和论坛内的论坛都提供相同的奖励。（甚至还可向外部论坛传送奖励。若这种情况，该博客需有以太坊社交网钱包。）
-5。虽提供公开货币拥有量顺序、推荐等功能，但还是建议生产者不可以直接确认。（根据论坛运营者的权限，可以公开拥有货币量，并且对特定货币拥有者支援营销或提供内容。）但若允许货币本身可以向外部传送的话，应根据安全等理由最好不公开。
+1. 可通过以太坊社交网或基于以太坊社交网的代币来直接购买外部广告。
+2. 可将这种广告的奖励提供给内容生产者。
+3. 提供限制人均推荐或捐赠次数的功能，实现民主的投票。
+4. 像博客和论坛内的论坛都提供相同的奖励。（甚至还可向外部论坛传送奖励。若这种情况，该博客需有以太坊社交网钱包。）
+5. 虽提供公开货币拥有量顺序、推荐等功能，但还是建议生产者不可以直接确认。（根据论坛运营者的权限，可以公开拥有货币量，并且对特定货币拥有者支援营销或提供内容。）但若允许货币本身可以向外部传送的话，应根据安全等理由最好不公开。
 
 ### 为实际适用所需的API
 
@@ -238,29 +238,29 @@ self.storage[to] = self.storage[to] + value
 
 基本需要的API目录
 
-1.锁定
+1. 锁定
 * 定义：锁定功能是指将使用者的货币在特定期间或特定活动期间内冻结状态变化。
 * 这是为了保障交易之后的程序或提供信托账户功能。 
 * 大部分锁定是使用者自己选择而实行的，但一部分是系统自动赋予锁定功能。 
 * 使用者指定锁定的种类：是为交易的准备、拍卖、可取消的传送。
 * 系统指定的锁定：是关于账户的区块状态、交易确认的准备。
 * 解锁的方法
-2.货币生成（在论坛上分配给使用者的行为）
+2. 货币生成（在论坛上分配给使用者的行为）
 * 定义：不是生成实际的货币，而是在论坛内部拥有者分配给使用者的行为。 
 * 一般与论坛内部的累计分数系统或积分相结合后支付。 
 * 通过参与活动、留言、推荐等持续分配。 
 *分配的API里存在许多“恶意”的使用者。这除了被盗外，还会发生反复注册、推荐的帮助等。若不能生成适用于API的CAP，会引起非常致命的问题。所以需铭记拥有的货币量会一夜之间蒸发，论坛内会剧增通货膨胀。
 *支持手动分配。虽然可以自动分配，但可以通过手动分配管理总量。
-3.单方提供
+3. 单方提供
 * 定义：在论坛内使用者给其他使用者或客体（企业会员等）传送货币的行为。
 * 利用于收费推荐或应征活动、捐赠。 
 * 看似交易，但处理为单方提供是没有定期的预订（若社交发行时收取的货币等）、顾客等不能收取的处理为单方提供。 
 * 单方提供应与通过钱包流入外部的“钱包出帐”区分开来。
-4.双方交易
+4. 双方交易
 * 定义：使用者间包含货币交易的行为。 
 * 因为论坛并非交易所，但可视为不经常发生的二手交易或数字内容交易。 
 * 将提供非常有限的API。为了将这一部分更加广泛地利用，建议与高水平的程序师一同进行开发。一般提供的API不包含这些所有商业目的，这些商业性使用包含着比较广泛的安全焦点和责任素材。一般API不包含保证服务，这部分应在各个论坛的责任下添加项目。 
-5.钱包进出帐地址的生成
+5. 钱包进出帐地址的生成
 * 定义：为了收取个别使用者货币的论坛的钱包地址的生成及管理。 
 * 货币的钱包即是“代币”形式，也可生成和管理个人钱包。但论坛会员不需非得有钱包，因为这等于浪费。论坛可生成或管理每个会员进出帐的钱包地址，所以也可以便捷地收取或发送外部的货币。 
 * 均衡管理存取款与实际内部拥有货币十分重要。这不仅是其他API难以提供的项目，而且还与论坛政策有着紧密的关系。这部分基于钱包的均衡，调节论坛其他领域的均衡或生成任意调整账户来调节均衡。 
@@ -276,7 +276,7 @@ self.storage[to] = self.storage[to] + value
 * 即使是有名的笔者，但比起笔者中心的搜索更依赖于一般推荐的留言板。
 * 留言板为平准化，应持续管理。但平等的论坛并非是好的。此外管理多样新人和非法的留言板是不可缺少的。 
 
-2.个人博客形式的论坛。个人可以创作，还可以长期连载博客。所以有利于制作及提供较高水平的内容。但要多宣传或曝光自己，因而会加重贫富分化的现象。因属于个人服务，会出现广告费或合作费用等实质性的销售或收益。这些激励都会给予创造者很大的帮助。
+2. 个人博客形式的论坛。个人可以创作，还可以长期连载博客。所以有利于制作及提供较高水平的内容。但要多宣传或曝光自己，因而会加重贫富分化的现象。因属于个人服务，会出现广告费或合作费用等实质性的销售或收益。这些激励都会给予创造者很大的帮助。
 * 因为是博客形式，虽然和创作者的能力成正比，但能够展现优秀而多样的才艺和表现。
 * 因此对创作需要付出努力，这样也会出现质量的差异。 
 * 可以展现广告等多种收益模式，扩大更多的关注与邻居来确保稳定的内容供应处，最终能够增大收益。
@@ -292,7 +292,7 @@ self.storage[to] = self.storage[to] + value
 * 将本人的帖子分组成为博客化或链接形式。 
 * 分享该文的广告或点击的信息。 
 
-2.允许利用货币的“费用支付型推荐”和民主推荐，使其发生直接性的收入。 
+2. 允许利用货币的“费用支付型推荐”和民主推荐，使其发生直接性的收入。 
 * 在广告费或推荐等利用以太坊社交网，向创造者直接支付补偿。 
 * 广告主购买货币后，利用更好的过滤器来充值。 
 * 在该文和留言上都利用“费用支付型推荐”，读者可以向创作者支付补偿。 
@@ -308,34 +308,34 @@ self.storage[to] = self.storage[to] + value
 
 以太坊社交网从问世开始都是以论坛的集体智慧而生成的。除开发者外，还由广泛的参与其中。因此在分配货币的过程给予很多人补偿项目。他们是参与开发的开发者以及帮助营销的、贡献于区块链及加密货币的改善与发展的各种从事者。以太坊社交网不是非要改善的，但还包括ddengle或为我们开发的Git hub以外的活动。此外还包含为挖矿的硬件和管理软件以及现有货币的实质性利用的建议，这与有无收入无关。但这些补偿项目排除了为ICO的新货币开发。到目前为止ICO本身更接近于收入模式，因此今后有可能会改变。有关补偿项目范围的详细标准如下。
 
-1.贡献于以太坊社交网的开发者 
+1. 贡献于以太坊社交网的开发者 
 * 贡献于以太坊社交网Git hub中直接参与开发、修改、稳定性
 * 贡献于对非项目的维基内容的添加、修改、完善
 * 贡献于各个国家语言及政策改善
 * 贡献于有关以太坊社交网的实质性利用的国内外业务合作
 * 贡献于个人评价演算法开发
-2.挖矿体系的改善者
+2. 挖矿体系的改善者
 * 贡献于以太坊社交网挖矿池的开发及维持管理
-3.货币的应用软件开发者
+3. 货币的应用软件开发者
 * 贡献于论坛、社交网站服务、游戏及有关媒体且基于以太坊社交网的分布式应用程序
 * 贡献于开发及改善应用软件的API开发
-4.利用营销及社交网站服务致力于开发加密货币以及改善形象的人
+4. 利用营销及社交网站服务致力于开发加密货币以及改善形象的人
 * 提供质与量的内容来贡献于以太坊社交网的营销及激活
-5.对政策的立案或方向性考察给予贡献的人
-6.对新的概念和可行性贡献的人
+5. 对政策的立案或方向性考察给予贡献的人
+6. 对新的概念和可行性贡献的人
 * 贡献于以太坊社交网的技术性、活用性、拓展性
 
 ### 补偿项目运营
 
 以太坊社交网的课题是公平评价贡献度来支付补偿。对于新的贡献与补偿，以太坊社交网计划持续讨论，并持续反映其结果。详细支援计划如下。
-1.个人捐赠激活方案
+1. 个人捐赠激活方案
 * 在以太坊社交网制作者论坛上登记内容制作者或程序员以及营销负责人，还可生成为捐赠的匿名账户。
 * 此账户不泄漏个人消息，并将以太坊社交网地址包含其中。 
 * 若此帐户中的任何一个会员捐赠的话，以太坊社交网运营者会捐赠与将该捐赠额相同的金额。 
 * 当然有每人捐赠额度，这可以防止因一个人过度捐赠使运营资金枯竭的现象，还可以调整公正的执行。
 * 以太坊社交网提供的模具可提高捐赠的安全性，并且将该捐赠的追加金额设计为符合内容提供者的利益的模式。 
 * 向捐赠者支付捐赠金额的优惠来激活个人捐赠。
-2.有关投票贡献顺序的补偿计划
+2. 有关投票贡献顺序的补偿计划
 * 对于个人给予的补偿，因为不具有客观性，因此进行定期或非定期的投票来反应集体智慧顺序并进行公开及补偿。
 * 通过每月或非定期的以太坊社交网站的推荐选定大奖名单。
 * 对于选定人员的实质性活动及帮助内容进行公开和在线投票。
