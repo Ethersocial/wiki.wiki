@@ -105,7 +105,7 @@ Participants can take part in cracking down the codes of such blockchain only th
 
 ### Mining
 
-![](https://ethersocial.network/images/forum_activation_eng.p)
+![](https://ethersocial.network/images/forum_activation_eng.png)
 
 The structure of blockchain is very simple. The concept is about 'whether the first block is normal' and 'whether every subsequent block is normal'. All we need to do is to check whether the newly created blockchain is created normally, and if this process is continued, we will be able to have all our assets and transactions in one blockchain.
 
