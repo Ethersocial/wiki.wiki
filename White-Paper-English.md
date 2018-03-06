@@ -105,7 +105,7 @@ Participants can take part in cracking down the codes of such blockchain only th
 
 ### Mining
 
-![]( https://ethersocial.network/images/blockchain_process_eng.png)
+![](https://ethersocial.network/images/blockchain_process_eng.png)
 
 The structure of blockchain is very simple. The concept is about 'whether the first block is normal' and 'whether every subsequent block is normal'. All we need to do is to check whether the newly created blockchain is created normally, and if this process is continued, we will be able to have all our assets and transactions in one blockchain.
 
@@ -318,7 +318,7 @@ List of basically required APIs
 
 
 ### Development direction
-![]( https://ethersocial.network/images/forum_activation_eng.png)
+![](https://ethersocial.network/images/forum_activation_eng.png)
 
 Advantages of the discussion forum composed of bulletin boards and blogs should be combined, and coins should be used as intermediaries for profit distribution and contents vitalization to make users intervene more actively. To this end, general creators should use the application software APIs of EtherSocial that are applicable. 
 1. Articles posted on the bulletin board should be able to be grouped in the form of a blog. 
