@@ -29,9 +29,9 @@
 *[区块链与挖矿（Blockchain and Mining）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E6%8C%96%E7%9F%BFblockchain-and-mining)
 [应用程序（Applications）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8Fapplications)
 *[代币系统（Token Systems）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9Ftoken-systems)
-[补偿型社交的适用过程]()
-*[货币事业化过程中所需部分]()
-*[为激活论坛的货币特征]()
+[补偿型社交的适用过程]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%A1%A5%E5%81%BF%E5%9E%8B%E7%A4%BE%E4%BA%A4%E7%9A%84%E9%80%82%E7%94%A8%E8%BF%87%E7%A8%8B)
+*[货币事业化过程中所需部分]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%B4%A7%E5%B8%81%E4%BA%8B%E4%B8%9A%E5%8C%96%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%89%80%E9%9C%80%E9%83%A8%E5%88%86)
+*[为激活论坛的货币特征]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%B8%BA%E6%BF%80%E6%B4%BB%E8%AE%BA%E5%9D%9B%E7%9A%84%E8%B4%A7%E5%B8%81%E7%89%B9%E5%BE%81)
 *[为使用货币的论坛必要条件]()
 *[拓展到游戏以外各种论坛的功能]()
 *[为实际适用所需的API]()
@@ -205,7 +205,7 @@ self.storage[to] = self.storage[to] + value
 
 若论坛想分配、转移、保存钱币，需一种如钱包般可控制货币的部分。其作用和以前“交易所”的作用差不多。
 
-###为使用货币的论坛必要条件
+### 为使用货币的论坛必要条件
 
 1.使用者可以专为自己制作存款钱包，然后可在区块链网络上通过该钱包收取外部的货币或代币。
 2.论坛作为本人热钱包的下一单位，可制作每个使用者的存款钱包，还可以收取外部暂时进账的论坛货币。
@@ -223,7 +223,7 @@ self.storage[to] = self.storage[to] + value
 14.尤其对使用者奖励推荐使用以太坊社交网或代币，但其目的还是让实际内容生产者获得利益。
 15.小型论坛自主开发货币不仅会遇到区块链的技术问题，还会遇到根据挖矿检验过程的问题。所以建议在以太坊社交网上发行代币。
 
-###扩展到游戏以外各种论坛的的功能
+### 扩展到游戏以外各种论坛的的功能
 
 以太坊社交网的设计首先是符合内容奖励型的论坛，为了适用于今后游戏论坛和社交网络服务将继续扩大其模具。
 1.可通过以太坊社交网或基于以太坊社交网的代币来直接购买外部广告。
@@ -232,7 +232,7 @@ self.storage[to] = self.storage[to] + value
 4.像博客和论坛内的论坛都提供相同的奖励。（甚至还可向外部论坛传送奖励。若这种情况，该博客需有以太坊社交网钱包。）
 5。虽提供公开货币拥有量顺序、推荐等功能，但还是建议生产者不可以直接确认。（根据论坛运营者的权限，可以公开拥有货币量，并且对特定货币拥有者支援营销或提供内容。）但若允许货币本身可以向外部传送的话，应根据安全等理由最好不公开。
 
-###为实际适用所需的API
+### 为实际适用所需的API
 
 在论坛上定义核心事项的功能，并说明该模具的实现方式。为了将货币适用于实际软件上，应拥有将钱包分配给每个会员的系统。这种壁垒从安全开始与好几个现有交易所存在的问题一样。设计货币时，虽然有版权保护和流通的功能，但若其使用者将钱包编制的话就无法使用了。所以以太坊社交网为了解决这些问题，在应用软件控制钱包与货币的部分提供API来解决问题。最初的API只局限在一般的论坛上，但为了在今后的博客和游戏道具交易中使用，会持续添加API。
 
