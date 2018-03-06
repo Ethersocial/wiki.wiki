@@ -1,4 +1,4 @@
-##基于智能合约的去中心化论坛应用程序平台
+## 基于智能合约的去中心化论坛应用程序平台
 
 2009年1月，首次生成区块的比特币在全世界掀起了货币改革。区块链作为区块链的最初使用及比特币帐本。是在之前无法信赖网络上利用值得信赖的区块链引起货币改革的第一个例子。之后随着持续地利用其技术也随之发展了起来。
 
@@ -12,23 +12,23 @@
 ### 目录
 
 ## 基于智能合约的去中心化论坛应用程序平台
-[历史（History）]()
-  * [比特币简介]()
-  * [比特币的极限]()
-  * [以太坊简介]()
-  * [以太坊的极限]()
-  * [虚拟货币简介]()
-  *[Steemit的极限]()
- [比特币与基本概念]()
-*[基本概念整理]()
-*[挖矿]()
-[以太坊社交网]()
-*[以太坊社交网的账户]（)
-*[消息与交易]()
-*[消息（Messages）]()
-*[区块链与挖矿（Blockchain and Mining）]()
-[应用程序（Applications）]()
-*[代币系统（Token Systems）]()
+[历史（History）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%8E%86%E5%8F%B2history)
+  * [比特币简介]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%AF%94%E7%89%B9%E5%B8%81%E7%AE%80%E4%BB%8B)
+  * [比特币的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%AF%94%E7%89%B9%E5%B8%81%E7%9A%84%E6%9E%81%E9%99%90)
+  * [以太坊简介]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%AE%80%E4%BB%8B)
+  * [以太坊的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%9A%84%E6%9E%81%E9%99%90)
+  * [虚拟货币简介]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E8%99%9A%E6%8B%9F%E8%B4%A7%E5%B8%81%E7%AE%80%E4%BB%8B)
+  *[Steemit的极限]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#steemit%E7%9A%84%E6%9E%81%E9%99%90)
+ [比特币与基本概念]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%AF%94%E7%89%B9%E5%B8%81%E4%B8%8E%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
+*[基本概念整理]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E7%9A%84%E6%95%B4%E7%90%86)
+*[挖矿]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%8C%96%E7%9F%BF)
+[以太坊社交网]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91)
+*[以太坊社交网的账户]（https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%9A%84%E8%B4%A6%E6%88%B7)
+*[消息与交易]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AF%E4%B8%8E%E4%BA%A4%E6%98%93)
+*[消息（Messages）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E6%B6%88%E6%81%AFmessages)
+*[区块链与挖矿（Blockchain and Mining）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E6%8C%96%E7%9F%BFblockchain-and-mining)
+[应用程序（Applications）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8Fapplications)
+*[代币系统（Token Systems）]( https://github.com/ethersocial/wiki/wiki/White-Paper-%5BChana%5D#%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9Ftoken-systems)
 [补偿型社交的适用过程]()
 *[货币事业化过程中所需部分]()
 *[为激活论坛的货币特征]()
@@ -184,8 +184,8 @@ self.storage[to] = self.storage[to] + value
 这是在此白皮书中说明的在毫无任何加工的情况下直接使用 “银行体系”的“状态变换函数（state transition function）”。不仅为了处理货币单位的定义和分配的最初工作，而且在处理其他合约账户的余额信息有可能会添加几行代码。但这些就是制作代币系统的全部过程。从理论上来看，以以太坊为基础的下一个单位的货币体系的代币系统是拥有比特币没有的原货币（比特币区块链联动的货币）的主要特征。还可以在支付交易费用时直接使用。通过以下过程可以实现此特征。为了执行合约，应拥有分配给发送人的货币量的ESN。然后在执行合约时，以手续费收取的内部货币可立即换钱后充值为以太坊社交网余额。使用者虽然可以利用ESN“激活”他们的账户，但与其将每个合约获取的金额来换ESN，不如再次使用充一次的ESN。
 
 
-##补偿型社交的适用过程
-###货币事业化过程中所需部分
+## 补偿型社交的适用过程
+### 货币事业化过程中所需部分
 以太坊社交网是为了支付型内容论坛而设计的。此外还有将博客形式的内容制作者邀请到论坛中的作用。货币是脱离服务器或DB认证均可适用于内容的点击式补偿、推荐补偿、直接购买。而且还连接在其他网站以各不相同的服务器为基础活动的内容。                                                    许多货币推出时都拥有一个以上的作用。通过利用区块链的技术与各种应用软件的白皮书，可以知道区块链贡献于多少个领域。但在许多货币中，如白皮书中所诉一样实用的货币的只是一小部分，这对货币和区块链的商业化产生了质疑。即使已通过很多安全验证和传送技术，并且可以流通许多应用软件及各种内容，但还需了解一下在现实生活中适用量少的货币的理由。
 1. 首先可以举区块链生态系统与一般内容/软件开发者间的差异。到目前为止区块链还是属于虚拟货币的领域，主要受挖矿者和投资者的关注，其他软件开发者对此关注度较低。
 2. 此外，比起将大量投资的ICO等投资金额安装在实质性的应用软件上，人们对通过有效营销来推出稳定货币更感兴趣，所以通过货币的生成和上市，一般都将焦点放在现有投资者的利益上。
