@@ -104,8 +104,8 @@ Participants can take part in cracking down the codes of such blockchain only th
  
 
 ### Mining
-![](https://ethersocial.network/images/forum_activation_eng.png)
-![](https://ethersocial.network/images/forum_activation_eng.png)
+
+![](https://ethersocial.org/images/forum_activation_eng.png)
 
 The structure of blockchain is very simple. The concept is about 'whether the first block is normal' and 'whether every subsequent block is normal'. All we need to do is to check whether the newly created blockchain is created normally, and if this process is continued, we will be able to have all our assets and transactions in one blockchain.
 
@@ -319,7 +319,7 @@ List of basically required APIs
 
 ### Development direction
 
-![](https://ethersocial.network/images/forum_activation_eng.png)
+![](https://ethersocial.org/images/blockchain_process_eng.png)
 
 Advantages of the discussion forum composed of bulletin boards and blogs should be combined, and coins should be used as intermediaries for profit distribution and contents vitalization to make users intervene more actively. To this end, general creators should use the application software APIs of EtherSocial that are applicable. 
 1. Articles posted on the bulletin board should be able to be grouped in the form of a blog. 
@@ -386,18 +386,17 @@ The challenges of EtherSocial are to assess the level of contribution on a fair 
     * The first ESN was mined on December 26, 2017.
     * A beta test carried out by selecting members of the forum 'DDengle' on January 15, 2018.
     * 4 million coins allocated to the forum 'DDengle' in the fourth week of January 2018 
-      (to be used for the next ten years).
+(to be used for the next ten years).
     * The first ESN coin mining pool opened in the fourth week of January 2018.
     * Direction of batch coin distribution announced to the members of 'DDengle' in the 
-      fourth week of January 2018.
-      (Existing member ratings and activity index reflected) 
+fourth week of January 2018.
+(Existing member ratings and activity index reflected) 
     * Formal launch of the EtherSocial coin in the fourth week of January 2018 (official launch).
     * Additional coin distribution to members of 'DDengle' in February 2018.
     * Release of official ESN White Paper in February 2018.
-    * Announcement for joint development with external forum based on ESN in March 2018 
-      (technological support for token development of external forum).
-    * Official announcement of APIs for the use of external forums in April 2018 
-      (application cases of DDengle etc.).
+    * Announcement for joint development with external forum based on ESN in March 2018 (technological support for token development of external forum).
+* Official announcement of APIs for the use of external forums in April 2018 
+(application cases of DDengle etc.).
     * Meetup to be held through the mining conference in April 2018.
     * Launch of coins for the use in overseas forums in the third quarter of 2018.
     * Listing of ESN on foreign exchanges in the third quarter of 2018.
