@@ -17,4 +17,4 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 ## Downloads
 Bleeding edge code can be cloned from the develop branch of their git repositories:
 
-* https://github.com/ethersocial/go-esn
+* https://github.com/ethersocial/go-esn/releases
