@@ -22,8 +22,8 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 - Reddit: https://www.reddit.com/r/ethersocial
 - Discord: https://discord.gg/rVzc4aV
 - Ddengle: https://www.ddengle.com/esn
-- block explorer: https://ethersocial.net
-- bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487.20
+- Block explorer: https://ethersocial.net
+- Bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487.20
 
 ## Downloads
 Bleeding edge code can be cloned from the develop branch of their git repositories:
