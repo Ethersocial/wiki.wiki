@@ -13,6 +13,19 @@ See here.
 ## Getting started
 To get the basic concepts of Ethereum visit the Ethereum homepage over at http://ethereum.org. For another introduction targeted for end-users but also for (aspiring) developers and others, see here. If you want to get a deeper understanding, start by reading the whitepaper and the design rationale. For a more formal review, read the yellow paper. If you are interested in developing smart contracts you can see here, as well as under dapp development in the sidebar.
 
+## Where can I learn more about Ethersocial?
+
+- Main site: https://ethersocial.org
+- Github: https://github.com/ethersocial
+- Blog: https://blog.ethersocial.org
+- Twitter: https://twitter.com/ESNfoundation
+- Reddit: https://www.reddit.com/r/ethersocial
+- Discord: https://discord.gg/rVzc4aV
+- Ddengle: https://www.ddengle.com/esn
+- esn-stats: https://escstats.gonsmine.com
+- block explorer: https://ethersocial.net
+- bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487.20
+- Whitepaper: https://github.com/ethersocial/wiki/wiki/White-Paper
 
 ## Downloads
 Bleeding edge code can be cloned from the develop branch of their git repositories:
