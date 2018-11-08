@@ -6,7 +6,7 @@ API
 <pre><code>https://rpc.ethersocial.net/account/balance/address/0xddbd2b932c763ba5b1b7ae3b362eac3e8d40121a?tag=latest&apikey=YourApiKeyToken</pre></code>
 
 Result
-<pre><code>{"status":"1","message":"OK","result":"657442832174589898951364"}</pre></code>
+<pre><code>{"status":"1","message":"OK","result":"100000000000000000"}</pre></code>
 
 
 
