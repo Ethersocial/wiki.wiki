@@ -78,16 +78,13 @@ Result
    "limit":50,
    "page":1,
    "pages":1
-}
-</pre></code>
+}</pre></code>
 
 
 # Token
 ### Get Token Balance
 API
-<pre><code>
-https://api.ethersocial.net/account/balance/address/0xddbd2b932c763ba5b1b7ae3b362eac3e8d40121a?contractaddress=0xb8c77482e45f1f44de1745f52c74426c631bdd52&apikey=YourApiKeyToken
-</pre></code>
+<pre><code>https://api.ethersocial.net/account/balance/address/0xddbd2b932c763ba5b1b7ae3b362eac3e8d40121a?contractaddress=0xb8c77482e45f1f44de1745f52c74426c631bdd52&apikey=YourApiKeyToken</pre></code>
 
 Result
 <pre><code>{"status":"1","message":"OK","result":"100000000000000000"}</pre></code>
