@@ -82,7 +82,7 @@ Result
 </pre></code>
 
 
-#Token
+# Token
 ### Get Token Balance
 API
 <pre><code>
