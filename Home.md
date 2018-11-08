@@ -25,6 +25,9 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 - Block explorer: https://ethersocial.net
 - Bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487.20
 
+## Public API
+ - [Ethersocial Public API]
+
 ## Downloads
 Bleeding edge code can be cloned from the develop branch of their git repositories:
 
