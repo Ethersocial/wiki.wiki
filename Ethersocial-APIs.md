@@ -74,7 +74,7 @@ Result
          "id":"0xa79f9c5ff628279782af96616275db55e84fa5e5279704fa167f07c10ffd3a12"
       }
    ],
-   "total":4,
+   "total":2,
    "limit":50,
    "page":1,
    "pages":1
