@@ -2,7 +2,7 @@
 * [Home](https://github.com/ethersocial/wiki/wiki/)
 
 **Papers**
-* [Ethersocail Public API](https://github.com/ethersocial/wiki/wiki/Ethersocial-Public-API)
+* [Ethersocail APIs](https://github.com/ethersocial/wiki/wiki/Ethersocial-APIs)
 
 **white paper**
 * [EtherSocial Whitepaper[En]](https://github.com/ethersocial/wiki/wiki/White-Paper)
