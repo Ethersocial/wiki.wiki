@@ -28,6 +28,9 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 ## Public API
  - [Ethersocail APIs](https://github.com/ethersocial/wiki/wiki/Ethersocial-APIs)
 
+## Ethersocial ERC20 Standard Token Solidity
+ - [Ethersocial ERC20 Token Standard](https://github.com/ethersocial/wiki/blob/master/Ethersocial_ERC20_Token_Standard)
+
 ## Downloads
 Bleeding edge code can be cloned from the develop branch of their git repositories:
 
