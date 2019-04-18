@@ -17,13 +17,13 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 
 - Main site: https://ethersocial.org
 - Github: https://github.com/ethersocial
-- Blog: https://blog.ethersocial.org
+- Github: https://github.com/EthersocialNetwork
 - Twitter: https://twitter.com/ESNfoundation
 - Reddit: https://www.reddit.com/r/ethersocial
 - Discord: https://discord.gg/rVzc4aV
-- Ddengle: https://www.ddengle.com/esn
+- Ddengle Community: https://www.ddengle.com/esn
 - Block explorer: https://ethersocial.net
-- Bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487.20
+- Bitcointalk ANN: https://bitcointalk.org/index.php?topic=3126487
 
 ## Public API
  - [Ethersocail APIs](https://github.com/ethersocial/wiki/wiki/Ethersocial-APIs)
@@ -32,6 +32,5 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
  - [Ethersocial ERC20 Token Standard](https://github.com/ethersocial/wiki/blob/master/Ethersocial_ERC20_Token_Standard)
 
 ## Downloads
-Bleeding edge code can be cloned from the develop branch of their git repositories:
 
-* https://github.com/ethersocial/go-esn/releases
+* https://github.com/ethersocial/go-ethersocial/releases
