@@ -17,7 +17,9 @@ To get the basic concepts of Ethereum visit the Ethereum homepage over at http:/
 
 - Main site: https://ethersocial.org
 - Github: https://github.com/ethersocial
-- Github: https://github.com/EthersocialNetwork
+- Github: https://github.com/EthersocialNetwork (Community driven working repo.)
+- Wiki: here.
+- Wiki: more documents found at https://github.com/EthersocialNetwork/wiki/wiki
 - Twitter: https://twitter.com/ESNfoundation
 - Reddit: https://www.reddit.com/r/ethersocial
 - Discord: https://discord.gg/rVzc4aV
